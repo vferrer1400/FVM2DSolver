@@ -1,0 +1,29 @@
+{  
+    "version": "0.2.0",  
+    "configurations": [  
+        {  
+            "name": "Debug Fortran App (gdb)",  
+            "type": "cppdbg", // Use the C++ debugger, which works for Fortran with gdb  
+            "request": "launch",  
+            // The path to your compiled executable.  
+            // ${command:cmake.launchTargetPath} is a magic variable from CMake Tools  
+            // that automatically finds the path of the currently selected launch target.  
+            "program": "${command:cmake.launchTargetPath}",  
+            "args": [],  
+            "stopAtEntry": false,  
+            "cwd": "${workspaceFolder}",  
+            "environment": [],  
+            "externalConsole": false,  
+            "MIMode": "gdb",  
+            "setupCommands": [  
+                {  
+                    "description": "Enable pretty-printing for gdb",  
+                    "text": "-enable-pretty-printing",  
+                    "ignoreFailures": true  
+                }  
+            ],  
+            // This tells the debugger to run the 'build' task before launching.  
+            "preLaunchTask": "CMake: build"  
+        }  
+    ]  
+}  

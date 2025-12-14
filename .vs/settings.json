@@ -1,0 +1,12 @@
+{  
+    // Tells the Fortran extension where to find compiled module files (.mod)  
+    // for IntelliSense. 'build' is the default directory created by CMake Tools.  
+    "fortran.includePaths": [  
+        "${workspaceFolder}/build"  
+    ],  
+    // Helps CMake Tools find your compilers. You will typically select your  
+    // "Kit" from the UI, but this shows an example.  
+    "cmake.configureSettings": {  
+        "CMAKE_Fortran_COMPILER": "C:/msys64/mingw64/bin/gfortran.exe"  
+    }  
+}
